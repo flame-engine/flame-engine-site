@@ -18,7 +18,7 @@
   "homepage": "https://github.com/flame-engine/flame-engine-site#readme",
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
-    "cssnano": "^7.1.9",
+    "cssnano": "^10.1.1",
     "postcss": "^8.5.26",
     "tailwindcss": "^4.3.3"
   }
